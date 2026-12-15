@@ -16,3 +16,7 @@ hr{border:0;border-top:1px solid rgba(41,38,36,.15);margin:56px 0}
 .get{display:inline-flex;align-items:baseline;gap:14px;margin-top:32px;padding:14px 26px;border-radius:999px;background:var(--red);color:var(--card);font:700 15px/1 "Zen Kaku Gothic New",sans-serif;text-decoration:none}
 .get span{font:500 11px "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
 .get:hover{filter:brightness(.94)}
+.facts{border-collapse:collapse;width:100%;font-size:14px}.facts th{text-align:left;font:500 11px "IBM Plex Mono",monospace;letter-spacing:.08em;color:var(--muted);padding:10px 16px 10px 0;vertical-align:top;white-space:nowrap;border-top:1px solid rgba(41,38,36,.12)}.facts td{padding:8px 0;border-top:1px solid rgba(41,38,36,.12)}
+.assets{display:grid;grid-template-columns:1fr 1.78fr 1.9fr;gap:12px;margin:16px 0;align-items:center}.assets a.wide{grid-column:span 1}.assets img,.shots img{width:100%;display:block;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.shots{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+@media(max-width:520px){.assets{grid-template-columns:1fr}.shots{grid-template-columns:repeat(3,1fr)}}
